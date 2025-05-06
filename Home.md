@@ -10,7 +10,7 @@
 **Our mission** is to realize a large-scale open source ecosystem that is a powerful and user-friendly environment that promotes open education, effective experience sharing and organization of progressive research and development of innovative prototypes and products within GyberExperiment.   
 
 > **Our vision is to become a global hub for advanced enthusiasts and developers, revolutionizing enterprise development through decentralized collaboration.**
-{.is-info}
+
 
 
 ## Fundamental values of the progressive technology community
@@ -139,7 +139,7 @@ Ensuring the long-term viability of the community and its projects.
 Stimulate innovation by working on progressive projects that push technological boundaries.
 
 > **Our commercial activities provide financial support and provide participants with practical experience and opportunities to work on innovative projects.**
-{.is-info}
+
 
 
 ##  Structure and Reward Mechanisms
@@ -266,7 +266,7 @@ Empowering society, resisting monopolization, and stimulating innovation.
 Our participation in commercial projects ensures that we have the necessary resources to continue expanding technological boundaries. Together, we can revolutionize corporate development and have a significant impact in various fields of science and technology.
 
 > We invite you to become a part of **Gybernaty** and contribute to shaping the future of technology.
-{.is-info}
+
 
 #### Join us today and turn your ideas into reality!
 
@@ -302,7 +302,7 @@ Our participation in commercial projects ensures that we have the necessary reso
 ### Platform and technology
 > To facilitate communication and collaboration, we have developed 
 **DSP** is a decentralized social network owned and operated by users using DAO funds.
-{.is-info}
+
 
 
 #### the platform offers:
@@ -313,7 +313,7 @@ Our participation in commercial projects ensures that we have the necessary reso
 - **Crypto Asset Management**
 
 > **We prioritize the security and privacy of our users' data.** 
-{.is-warning}
+
 
 
 **The platform offers several levels of protection:**
@@ -325,7 +325,7 @@ Our participation in commercial projects ensures that we have the necessary reso
 
 ### Decentralization
 > **DSP** is developed with a modular, scalable open source architecture that promotes decentralization and public development.
-{.is-info}
+
 
 
 **Modular design allows users to contribute to code, modules or functions.** 
@@ -333,7 +333,7 @@ Our participation in commercial projects ensures that we have the necessary reso
 ## Management structure
 ### Decentralized Autonomous Organization (DAO)
 > **Gybernaty uses DAO contract technology, which gives community members the opportunity to participate in decision-making processes and community development.**
-{.is-info}
+
 
 
 **With the help of the DAO, participants can:** 
@@ -343,18 +343,16 @@ Our participation in commercial projects ensures that we have the necessary reso
 
 ## Tokenomics
 > **We use the UtilityToken community to facilitate interaction with the platform and management.**
-{.is-info}
+
 
 
 ### Community Token (Gbr):`0xa970cae9fa1d7cca913b7c19df45bf33d55384a9`
 
 >  **This is an internal community token that participants receive by completing tasks.**
-{.is-warning}
+
 
 **(Gbr)** necessary for interaction with the **GyberNet** blockchain and the **GyberComputer** distributed computing network, it is also used to manage the experiment and make collective decisions. 
 > **It also serves as a means of evaluating the work on projects within the community.**
-{.is-info}
-
 
 
 ## LQD - AI-Assets-Manager
